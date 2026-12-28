@@ -1,0 +1,15 @@
+{
+ "changelogs": [
+  {
+   "title": "Versión 1.0",
+   "text": "Publicado SAHP Panel.",
+   "date": "2026-12-28"
+  }
+ ],
+ "formats": [
+  {
+   "name": "Informe de arresto",
+   "text": "Yo, [RANGO Y NOMBRE DEL OFICIAL], realizaba labores de patrullaje de caminos en [LOCALIZACIÓN] cuando observé [DESCRIPCIÓN DEL VEHÍCULO Y COMPORTAMIENTO DEL CONDUCTOR]. Ante dicha situación, procedí a [ACTUACIÓN POLICIAL INICIAL].\nSin embargo, el conductor [REACCIÓN DEL SOSPECHOSO], iniciándose [DESCRIPCIÓN DE LA PERSECUCIÓN O INTERVENCIÓN].\nTras [DURACIÓN O DESARROLLO DE LOS ACONTECIMIENTOS], con apoyo de [AGENCIAS O UNIDADES INTERVINIENTES], [DESCRIPCIÓN DE LA DETENCIÓN].\nUna vez retenido, el sospechoso fue identificado como [NOMBRE DEL SOSPECHOSO].\nDurante el registro personal se encontraron [RELACIÓN DETALLADA DE OBJETOS, ARMAS O SUSTANCIAS]."
+  }
+ ]
+}
