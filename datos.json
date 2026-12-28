@@ -1,6 +1,11 @@
 {
  "changelogs": [
   {
+   "title": "SAHP Panel v1 — ¡Ya disponible!",
+   "text": "Formulario de reporte de arresto disponible.",
+   "date": "2026-12-28"
+  },
+  {
    "title": "Versión 1.0",
    "text": "Publicado SAHP Panel.",
    "date": "2026-12-28"
